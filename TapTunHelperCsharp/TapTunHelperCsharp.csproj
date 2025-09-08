@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<LangVersion>latest</LangVersion>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<PackageId>TapTunHelperCsharp</PackageId>
+		<Version>1.0.6</Version>
+		<Authors>5656565566</Authors>
+		<PackageProjectUrl>https://github.com/5656565566/TapTunHelperCsharp</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/5656565566/TapTunHelperCsharp.git</RepositoryUrl>
+		<PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+		<RepositoryType>git</RepositoryType>
+		<Description>A cross-platform .NET wrapper for creating and managing TUN/TAP virtual network devices.</Description>
+		<PackageTags>tuntap;networking;vpn;virtual-network</PackageTags>
+		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<None Include="..\README.md" Pack="true" PackagePath="\"/>
+		<None Include="..\README_EN.md" Pack="true" PackagePath="\"/>
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Include="runtimes\**\*.dll;runtimes\**\*.so">
+			<Pack>true</Pack>
+			<PackagePath>runtimes</PackagePath>
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+	</ItemGroup>
+</Project>
