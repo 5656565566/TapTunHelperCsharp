@@ -37,7 +37,7 @@ using TapTunHelperCsharp;
 using System;
 using System.Text;
 
-using var tapTun = new TapTun();
+using var tapTun = new TapTun("xxx");
 
 Console.WriteLine($"[INFO] Device opened: {tapTun.DeviceInfo.IfName}");
 

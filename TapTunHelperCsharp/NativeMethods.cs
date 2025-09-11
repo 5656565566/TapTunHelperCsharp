@@ -6,9 +6,9 @@ internal static partial class NativeMethods
 {
     private const string LibraryName = "taptun";
 
-    [LibraryImport(LibraryName, EntryPoint = "TapTun_Open")]
+    [LibraryImport(LibraryName, EntryPoint = "TapTun_Open", StringMarshalling = StringMarshalling.Utf8)]
     [UnmanagedCallConv(CallConvs = new[] { typeof(System.Runtime.CompilerServices.CallConvCdecl) })]
-    public static partial IntPtr TapTun_Open();
+    public static partial IntPtr TapTun_Open(string name);
 
     [LibraryImport(LibraryName, EntryPoint = "TapTun_GetMacAddress")]
     [UnmanagedCallConv(CallConvs = new[] { typeof(System.Runtime.CompilerServices.CallConvCdecl) })]

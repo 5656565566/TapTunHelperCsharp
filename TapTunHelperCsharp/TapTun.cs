@@ -21,10 +21,11 @@ public class TapTun : IDisposable
     /// <summary>
     /// 打开第一个可用的 TAP 设备并初始化实例。
     /// </summary>
+    /// <param name="name">网卡设备名称</param>
     /// <exception cref="Exception">如果无法打开设备，则抛出异常。请确保驱动已正确安装且程序有足够权限。</exception>
-    public TapTun()
+    public TapTun(string name)
     {
-        _deviceHandle = NativeMethods.TapTun_Open();
+        _deviceHandle = NativeMethods.TapTun_Open(name);
         if (_deviceHandle == IntPtr.Zero)
         {
             throw new Exception("Failed to open TAP device. Ensure the driver is installed and you have permissions.");
